@@ -1,4 +1,4 @@
-Welcome to the SRC_Xcode8 wiki!
+Detect Strong Reference Cycles with Xcode8
 
 What's is SRC (Strong Reference Cycles)
 check Apple docmentation in [link](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/AutomaticReferenceCounting.html#//apple_ref/doc/uid/TP40014097-CH20-ID52)
