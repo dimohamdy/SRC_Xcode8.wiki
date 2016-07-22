@@ -15,5 +15,4 @@ there is two steps to detect this
 
 # Memory Debugging
  Memory Debugger dives deep into your object graph.
-![Object Graph](test) 
- 
+![Object Graph](https://raw.githubusercontent.com/dimohamdy/SRC_Xcode8/master/Assets/Screen%20Shot%202016-07-22%20at%201.12.05%20PM.png) 
